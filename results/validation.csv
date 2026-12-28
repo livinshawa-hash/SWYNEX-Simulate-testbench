@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (practice row T08: reset=0 enable=1 a=1 b=1)",out=1,out=1,PASS,results/sim_log.txt line T08
+T02,"Missing or empty input (X01: input_a blank)",row rejected,row rejected,PASS,results/sim_log.txt REJECT missing field
+T03,"Constraint violation (X02: input_a=2)",row rejected,row rejected,PASS,results/sim_log.txt REJECT not 0/1
